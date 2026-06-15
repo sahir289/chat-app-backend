@@ -1,4 +1,4 @@
-const PLATFORM_NAME_DEFAULT = process.env.PLATFORM_NAME || "Mitra Varta";
+const PLATFORM_NAME_DEFAULT = process.env.PLATFORM_NAME || "Queries Resolve";
 
 export function getEmailTemplate(content: string, platformName?: string): string {
   const platform = platformName || PLATFORM_NAME_DEFAULT;

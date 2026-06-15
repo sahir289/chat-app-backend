@@ -6,8 +6,8 @@ export const WEBSITE_ANALYTICS_SITES = {
     },
     mitraVarta: {
         id: "mitra-varta",
-        label: "Mitra Varta Website",
-        description: "Mitra Varta marketing site traffic and engagement",
+        label: "Queries Resolve Website",
+        description: "Queries Resolve marketing site traffic and engagement",
     },
 } as const;
 

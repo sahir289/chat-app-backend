@@ -1,7 +1,7 @@
 import { EmailTemplateResult, PasswordChangedTemplateProps } from "../../emailTypes";
 import { getEmailTemplate } from "../../emailUtils";
 
-const PLATFORM_NAME_DEFAULT = process.env.PLATFORM_NAME || "Mitra Varta";
+const PLATFORM_NAME_DEFAULT = process.env.PLATFORM_NAME || "Queries Resolve";
 
 export function passwordChangedTemplate(
     props: PasswordChangedTemplateProps

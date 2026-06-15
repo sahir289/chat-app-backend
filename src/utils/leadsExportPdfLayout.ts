@@ -31,8 +31,8 @@ export const leadsExportPdfTheme = {
 } as const;
 
 /** Public site for platform branding links in PDF exports. */
-export const MITRAVARTA_PLATFORM_URL = "https://mitravarta.com/";
-export const MITRAVARTA_PLATFORM_NAME = "Mitra Varta";
+export const MITRAVARTA_PLATFORM_URL = "https://queriesresolve.com/";
+export const MITRAVARTA_PLATFORM_NAME = process.env.PLATFORM_NAME || "Queries Resolve";
 
 const THEME = leadsExportPdfTheme;
 

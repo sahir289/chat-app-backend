@@ -359,7 +359,7 @@ export async function widgetScriptHandler(req: Request, res: Response) {
     iframe.style.top = "0";
     iframe.style.left = "0";
     iframe.style.zIndex = "2";
-    iframe.title = "Mitra Varta Chat Widget";
+    iframe.title = "Queries Resolve Chat Widget";
     iframe.allow = "clipboard-read; clipboard-write";
     iframe.loading = "eager";
     
